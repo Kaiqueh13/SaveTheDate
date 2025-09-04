@@ -1,0 +1,147 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  font-family: 'Staatliches', sans-serif;
+  color: white;
+}
+
+/* Seção da imagem */
+.hero {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 100vh;
+  object-fit: cover;
+}
+
+/* Seção cabaré */
+.cabaret-section {
+  background-color: #000;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* Letreiro com luzes */
+.marquee-text {
+  display: inline-block;
+  text-align: center;
+  animation: flicker 2s infinite;
+}
+
+.marquee-text .line1 {
+  font-size: 2.5rem;
+  color: #f8d64e;
+  text-shadow:
+    0 0 5px #f8d64e,
+    0 0 10px #f8d64e,
+    0 0 20px #eab308,
+    0 0 40px #eab308;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.marquee-text .line2 {
+  font-size: 5rem;
+  color: #fff3c4;
+  font-family: 'Great Vibes', cursive;
+  text-shadow:
+    0 0 5px #fff3c4,
+    0 0 10px #facc15,
+    0 0 20px #facc15;
+  margin-bottom: 20px;
+}
+
+.marquee-text .line3 {
+  font-size: 2rem;
+  color: #f8d64e;
+  text-shadow:
+    0 0 5px #f8d64e,
+    0 0 10px #f8d64e,
+    0 0 20px #eab308;
+}
+
+/* Efeito flicker */
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.4;
+  }
+}
+
+/* Texto "SHOW" com outra fonte */
+.marquee-text span {
+  display: block;
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #fff3c4;
+  margin-top: 20px;
+  text-shadow:
+    0 0 5px #fff3c4,
+    0 0 10px #facc15,
+    0 0 20px #facc15;
+}
+
+/* Botão final */
+.button-container {
+  margin-top: 60px;
+}
+
+.coming-soon-btn {
+  background-color: #29304d;
+  color: white;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 0 10px #4b557e;
+}
+
+.coming-soon-btn:hover {
+  background-color: darkred;
+}
+
+/* Responsividade para textos e botão */
+@media (max-width: 768px) {
+  .marquee-text .line1 {
+    font-size: 1.8rem;
+  }
+
+  .marquee-text .line2 {
+    font-size: 3.5rem;
+  }
+
+  .marquee-text .line3 {
+    font-size: 1.5rem;
+  }
+
+  .marquee-text span {
+    font-size: 2rem;
+  }
+
+  .coming-soon-btn {
+    font-size: 1rem;
+    padding: 12px 24px;
+  }
+
+  .hero-img {
+    max-height: 70vh;
+    object-position: top;
+  }
+}
